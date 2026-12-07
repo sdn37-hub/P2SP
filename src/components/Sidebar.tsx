@@ -1,6 +1,7 @@
 import {
   ClipboardPlus,
   FileSpreadsheet,
+  HardDrive,
   LayoutDashboard,
   Printer,
   Table2,
@@ -101,10 +102,18 @@ export function Sidebar({
           <span className="font-medium text-slate-700 flex items-center gap-1.5">
             {connectionState === 'connected' ? (
               <Wifi className="w-3.5 h-3.5 text-emerald-600" />
+            ) : connectionState === 'local' ? (
+              <HardDrive className="w-3.5 h-3.5 text-sky-700" />
             ) : (
               <WifiOff className="w-3.5 h-3.5 text-amber-600" />
             )}
-            <span>{connectionState === 'connected' ? 'Sinkron Real-Time' : 'Menyambung...'}</span>
+            <span>
+              {connectionState === 'connected'
+                ? 'Sinkron Real-Time'
+                : connectionState === 'local'
+                ? 'Penyimpanan Browser'
+                : 'Menyambung...'}
+            </span>
           </span>
           <span className="font-mono text-[11px] text-slate-500 tabular-nums">
             {onlineUsers.length} aktif

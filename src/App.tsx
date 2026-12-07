@@ -104,6 +104,10 @@ export default function App() {
         );
       } else if (msg.includes('popup-closed-by-user')) {
         setGoogleAuthError('Jendela login Google ditutup sebelum proses selesai.');
+      } else if (msg.includes('unauthorized-domain')) {
+        setGoogleAuthError(
+          `Domain ${window.location.hostname} belum didaftarkan di Authorized Domains Firebase Authentication. Tambahkan domain tersebut di Firebase Console agar login Google Sheets aktif di Vercel.`
+        );
       } else {
         setGoogleAuthError(msg);
       }
