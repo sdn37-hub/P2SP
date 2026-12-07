@@ -1,0 +1,6 @@
+{
+  "name": "P2SP Monitoring — Revitalisasi SDN 104237 Dalu Sepuluh B",
+  "description": "Aplikasi monitoring progres pekerjaan harian real-time dan output Laporan Harian P2SP-2 Program Revitalisasi Sekolah Dasar 2026.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
